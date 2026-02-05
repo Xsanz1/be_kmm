@@ -73,7 +73,7 @@ class KeluarMasukBarangController extends Controller
                 'item_id'      => $request->item_id,
                 'nama'         => $item->nama,
                 'satuan'       => $item->satuan,
-                'keluar_masuk' => $request->keluarMasuk,
+                'keluar_masuk' => $request->keluarmasuk,
                 'tanggal'      => $request->tanggal,
                 'nominal'      => $request->nominal,
                 'keterangan'   => $request->keterangan,
